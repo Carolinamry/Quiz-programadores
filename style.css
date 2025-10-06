@@ -1,0 +1,113 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  background-color: rgb(245, 206, 242);
+  color: rgb(245, 121, 208);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+/* Container geral */
+main {
+  background-color: #c86feb; /* cinza bem escuro */
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+
+
+/* Título principal */
+h1 {
+  color: rgb(135, 72, 218); /* tom vibrante */
+  margin-bottom: 20px;
+
+}
+
+/* Perguntas */
+h2 {
+  color: rgb(241, 235, 236);
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+/* Texto explicativo */
+p {
+  color: rgb(233, 238, 243);
+  margin-bottom: 15px;
+}
+
+/* Inputs e selects */
+input[type="text"],
+input[type="date"],
+select {
+  width: 90%;
+  padding: 10px;
+  margin: 10px auto;
+  border: 1px solid magenta;
+  border-radius: 5px;
+  background-color: rgb(223, 218, 235);
+  color: black;
+}
+
+/* Radio e checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.1);
+}
+
+label {
+  color: white;
+  margin-right: 15px;
+}
+
+/* Botões */
+button {
+  background-color: fuchsia;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* Rodapé */
+footer {
+  color: rgb(245, 10, 10);
+  font-size: 0.9rem;
+  margin-top: 30px;
+}
+h1 {
+  background-color: rgb(236, 182, 236);  /* cor do bloquinho */
+  color: white;               /* cor do texto */
+  padding: 15px;              /* espaço interno */
+  border-radius: 10px;        /* cantos arredondados */
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* sombra */
+  display: inline-block;      /* pra virar um "bloco" visível */
+}
+section {
+  background-color: rgba(255, 182, 193, 0.2);
+  backdrop-filter: blur(10px); /* deixa o fundo embaçado */
+  -webkit-backdrop-filter: blur(10px); /* compatibilidade com Safari */
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  text-align: left;
+  color: white;
+}
+
+
+
+
+

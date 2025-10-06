@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta name="description" content="Quiz interativo para programadores iniciantes">
+    <title>Questionário para programadores</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+
+
+
+
+</head>
+
+<body>
+    <header>
+        <h1>Quiz para programadores</h1>
+    </header>
+    <main>
+        <!--introdução-->
+        <section>
+            <h2>Sobre o quiz!</h2>
+            <p>
+                Teste o que você sabe com o quiz divertido e rápido! São 10 perguntas variadas para desafiar seu
+                raciocínio e aprender curiosidades novas
+            </p>
+
+            <p>
+                Este quiz foi criado para testar seus conhecimentos de forma rápida e divertida, com perguntas de
+                diferentes temas e níveis variados.
+            </p>
+            <p>
+                É composto por 10 questões,e no final poderá ver quantas acertou.
+            </p>
+
+            <h3>Boa sorte!</h3>
+        </section>
+        <!--pergunta 1 multipla escolha-->
+        <section>
+            <h2>1-O que significa HTML?</h2>
+            <form>
+                <input type="radio" value="Hyper Text Markup Language" id="p1a" name="pergunta 1">
+                <label for="P1a">Hyper Text Markup Language</label><br>
+                <input type="radio" value="High Text Markdown Language" id="p1b" name="pergunta 1">
+                <label for="P1a">High Text Markdown Language</label><br>
+                <input type="radio" value="Hyperlink and Text Markup Language" id="p1c" name="pergunta 1">
+                <label for="P1a">Hyperlink and Text Markup Language</label><br>
+                <input type="radio" value="Home Tool Markup Language" id="p1d" name="pergunta 1">
+                <label for="P1a">Home Tool Markup Language</label><br>
+            </form>
+        </section>
+        <!--pergunta 2 subjetiva-->
+        <section>
+            <h2>2- Qual a tag correta pra criar um link?</h2>
+            <form>
+                <input type="text" id="p2" name="pergunta 2" placeholder="digite sua resposta">
+            </form>
+        </section>
+        <!--Pergunta 3 multipla escolha-->
+        <h2>3- Qual linguagem de programação é conhecida por sua simplicidade e é muito usada em ciência de dados</h2>
+        <section>
+            <form>
+                <input type="radio" value="Java" id="p1a" name="pergunta 1">
+                <label for="P1a">Java</label><br>
+                <input type="radio" value="Python" id="p1b" name="pergunta 1">
+                <label for="P1a">Python</label><br>
+                <input type="radio" value="C++" id="p1c" name="pergunta 1">
+                <label for="P1a">C++</label><br>
+                <input type="radio" value="Ruby" id="p1d" name="pergunta 1">
+                <label for="P1a">Ruby</label><br>
+            </form>
+        </section>
+        <!--pergunta 4 data-->
+        <section>
+            <h2>4-Em que ano foi lançada a primeira versão do HTML?</h2>
+            <form>
+                <input type="date" id="p4" name="pergunta4">
+            </form>
+        </section>
+        <!--pergunta 5 seleção múltipla-->
+        <section>
+            <h2>5-Quais dessas tecnologias são consideredas linguagens de programação?</h2>
+            <form>
+                <input type="checkbox" id="p5a" name="pergunta 5" value="Javascript">
+                <label for="p5a">Javascript</label>
+                <input type="checkbox" id="p5b" name="pergunta 5" value="HTML">
+                <label for="p5a">HTML</label>
+                <input type="checkbox" id="p5c" name="pergunta 5" value="Java">
+                <label for="p5a">Java</label>
+                <input type="checkbox" id="p5d" name="pergunta 5" value="CSS">
+                <label for="p5a">CSS</label>
+            </form>
+        </section>
+        <!--pergunta 6 upload arquivo -->
+        <section>
+            <h2>6-Qual dessas opções define corretamente uma cor de fundo rosa clara em CSS?</h2>
+            <form>
+                    <input type="radio" value=" background-color: lightpink;" id="p1a" name="pergunta 1">
+                <label for="P1a"> background-color: lightpink;</label><br>
+                <input type="radio" value="color: lightpink;" id="p1b" name="pergunta 1">
+                <label for="P1a">color: lightpink;</label><br>
+                <input type="radio" value=" background: #fff;" id="p1c" name="pergunta 1">
+                <label for="P1a"> background: #fff;</label><br>
+                <input type="radio" value="  background-color: #000;" id="p1d" name="pergunta 1">
+                <label for="P1a">  background-color: #000;</label><br>
+            </form>
+        </section>
+        <!--pergunta 7 subjetiva-->
+        <h2>7-Qual linguagem é usada para estilizar páginas web?</h2>
+        <form>
+            <input type="text" id="p7" name="pergunta 7" placeholder="digite sua resposta">
+        </form>
+        <!--pergunta 8 lista suspensa -->
+        <section>
+            <h2>8-Qual dessas linguagens é usada pra desenvolvimento web?</h2>
+            <select name="pergunta 7" id="p7">
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="Javascript">Javascript</option>
+                <option value="Csharp">Csharp</option>
+            </select>
+        </section>
+        <!--pergunta 9 imagem-->
+        <section>
+            <h2>Qual linguagem de programação é representada pela foto abaixo?</h2>
+            <img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*bdi1khId660AwBENjx9YNg.png"
+                alt="logotipo de uma linguagem de programação">
+            <input type=" text" id="p8" name="pergunta 8" placeholder="digite sua resposta">
+        </section>
+        <!--pergunta 10 multipla escolha-->
+        <section>
+            <h2>10-O que é Git?</h2>
+            <form>
+                <input type="radio" value="Um sistema de controle de versões" id="p10a" name="pergunta 10">
+                <label for="P1a">Um sistema de controle de versões</label><br>
+                <input type="radio" value="Uma linguagem de programação" id="p10b" name="pergunta 10">
+                <label for="P1a">Uma linguagem de programação</label><br>
+                <input type="radio" value="Um banco de dados" id="p10c" name="pergunta 10">
+                <label for="P1a">Um banco de dados</label><br>
+                <input type="radio" value="Um editor de texto" id="p10d" name="pergunta 10">
+                <label for="P1a">Um editor de textos</label><br>
+            </form>
+        </section>
+        <!--Gabarito-->
+        <section>
+            <h2>Verifique suas respostas</h2>
+            <details>
+                <summary>Clique aqui para ver as respostas</summary>
+                <ol>
+                    <li><strong>Hyper Text Markup Language</li>
+                    <li>
+                        < a>
+                    </li>
+                    <li>Python</li>
+                    <li>06/08/1991</li>
+                    <li>Java e Javascript</li>
+                    <li>background-color: lightpink;</li>
+                    <li>CSS</li>
+                    <li>Javascript</li>
+                    <li>Swift</li>
+                    <li>Um sistema de controle de versões</li></strong>
+                </ol>
+            </details>
+        </section>
+        <main>
+
+            <footer>
+                <p> Quiz de programação.<br>Espero que tenho gostado!</p>
+                &copy;Todos os direitos reservados<br>
+            </footer>
+</body>
+
+</html>
